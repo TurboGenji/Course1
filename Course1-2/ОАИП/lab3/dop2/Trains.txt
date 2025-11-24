@@ -1,0 +1,24 @@
+Soligorsk
+3
+13 30
+Minsk
+4
+16 30
+London
+5
+18 30
+Orlando
+1
+18 30
+Soligorsk
+30
+14 30
+Minsk
+20
+15 30
+Paris
+9
+9 30
+Moscow
+8
+15 30

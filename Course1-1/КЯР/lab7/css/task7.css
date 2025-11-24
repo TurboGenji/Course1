@@ -1,0 +1,11 @@
+.task7 {
+    margin-top: 100px;
+    border: 1px solid red;
+    width: 300px;
+    width: 300px;
+}
+.task7:hover {
+    color: green;
+    transition: 5s;
+    transition-timing-function: linear;
+}

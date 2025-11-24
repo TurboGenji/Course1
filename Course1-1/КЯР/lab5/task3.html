@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 3</title>
+    <style>
+        input {
+            border-radius: 5px;
+        }
+        body {
+            background-color: indigo;
+            font-size: 1.2em;
+            color: white;
+        }
+        form {
+            width: 30%;
+        }
+        input:not(input[type="checkbox"]):not(input[type="button"]):not(input[type="reset"]):not(input[type="date"]) {
+            width: 47%;
+        }
+        input[type="date"] {
+            width: 31%;
+        }
+        label {
+            display: inline-block;
+            width: 35%;
+        }
+        input[type="button"], input[type="reset"] {
+            background-color: navy;
+            box-shadow: 0 0 4px white;
+        }
+        select {
+            width:31%
+        }
+        span {
+            font-size: 0.7em;
+        }
+    input:empty {
+        background-color: rgba(255, 255, 255, .5);
+        color:rgba(255, 255, 255, 1);
+        box-shadow: inset 0 0 10px rgba(255, 255, 255, .75);
+        display: inline-block;
+        margin-right: 5px;
+}
+    input:focus, input[type=date] {
+        background-color: white;
+        color:black;
+    }
+    input[type="email"] {
+        background-color: rgba(255, 255, 255, .5);
+        color:rgba(255, 255, 255, 1);
+    }
+    </style>
+</head>
+<body>
+    <h1>Регистрация постоянного клиента</h1>
+    <form>
+        <p><label>Фамилия: </label><input><br></p>
+        <p><label>Имя: </label><input><br></p>
+        <p><label>Отчество: </label><input><br></p>
+        <p><label>Ваш возраст: </label><input><br></p>
+        <p><label>Пол: </label><input type="checkbox"><span>мужской</span> <input type="checkbox"><span>женский</span><br></p>
+        <p><label>Email:</label><input type="email"></p>
+        <p><label>Страна проживания</label><input></p>
+        <p><label>Откуда вы о нас узнали?</label><select name="da" id="net">
+            <option>Выберите вариант</option>
+            <option>Школа</option>
+            <option>Реклама на сайте казино</option>
+            <option>В общественном туалете</option>
+            <option>Дома от родителей</option>
+        </select></p>
+        <p><label>Дата заполнения:</label><input type="date" placeholder="дд.мм.гггг"></p>
+        <p><label></label><input value="Регистрация" type="button"><input value="Отмена" type="reset"></p>
+    </form>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Task 2</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <style>
+        .flex {
+            display: flex;
+            width: 400px;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        .flex div {
+            display: inline;
+            width: 50%;
+        }
+        
+        .input input {
+            width: 100%;
+        }
+        ul {
+            width: 10%;
+        }
+        li {
+            list-style-type: none;
+            border-radius: 10px;
+            padding-left: 10px;
+        }
+        li:nth-child(odd) {
+            background-color: aqua;
+        }
+        li:nth-child(even) {
+            background-color: red;
+        }
+    </style>
+</head>
+<body id="main">
+    <form id="form">
+            <div class="flex">
+                <div>Имя студента</div>
+                <div class="input"><input placeholder="Обязательно заполнить" id="name" required type="text"></div>
+            </div>
+            <div class="flex">
+                <div >Отчество студента</div>
+                <div class="input"><input placeholder="Обязательно заполнить" id="father" required type="text"></div>
+            </div>
+            <div class="flex">
+                <div >Фамилия студента</div>
+                <div class="input"><input placeholder="Обязательно заполнить" id="surname" required type="text"></div>
+            </div>
+            <div class="flex">
+                <div >Адрес почты</div>
+                <div class="input"><input id="mail" type="email"></div>
+            </div>
+            <div class="flex">
+                <div >Контактный номер</div>
+                <div class="input"><input id="phone" type="tel"></div>
+            </div>
+            <div class="flex">
+                <div>
+                    Ваш факультет
+                </div>
+                <div class="input">
+                    <select name="da" id="fac">
+                        <option>Выберите вариант</option>
+                        <option>ФИТ</option>
+                        <option>ХТиТ</option>
+                        <option>ПИМ</option>
+                    </select>
+                </div>
+            </div>
+            <div class="flex">
+                <div>
+                    Ваш курс
+                </div>
+                <div class="input">
+                    <select name="da" id="kurs">
+                        <option>Выберите вариант</option>
+                        <option>1 курс</option>
+                        <option>2 курс</option>
+                        <option>3 курс</option>
+                        <option>4 курс</option>
+                        <option>5 курс</option>
+                    </select>
+                </div>
+            </div>
+            <div class="flex">
+                <div>
+                    Ваша группа
+                </div>
+                <div class="input">
+                    <select name="da" id="group">
+                        <option>Выберите вариант</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                        <option>10</option>
+                    </select>
+                </div>
+            </div>
+            <div class="flex">
+                <div>
+                    <input id="button" type="button" value="Отправить">
+                </div>
+            </div>
+    </form>
+    <ul id="footer">
+    </ul>
+    <script>
+        document.getElementById("button").addEventListener("click", function() {
+            let re=document.getElementById('footer')
+            re.remove()
+
+            let footer = document.createElement('ul').id= "footer"
+            document.getElementById('main').append(footer)
+            
+            let name = document.createElement("li")
+            name.innerHTML=document.getElementById('name').value
+            document.getElementById('footer').append(name)
+
+            let no = document.createElement("li").innerHTML=document.getElementById('father').value
+            document.getElementById('footer').append(no)
+
+            let yes = document.createElement("li").innerHTML=document.getElementById('surname').value
+            document.getElementById('footer').append(yes)
+
+            let mail = document.createElement("li").innerHTML=document.getElementById('mail').value
+            document.getElementById('footer').append(mail)
+
+            let phone = document.createElement("li").innerHTML=document.getElementById('phone').value
+            document.getElementById('footer').append(phone)
+
+            let form1=document.getElementById('fac').querySelectorAll('option')
+            for (let i = 0; i < form1.length; i++) {
+                if (form1[i].selected) {        
+                    let selected=document.createElement("li").innerHTML=form1[i].value
+                    document.getElementById('footer').append(selected)
+                }
+            }
+
+            let form2=document.getElementById('kurs').querySelectorAll('option')
+            for (let i = 0; i < form2.length; i++) {
+                if (form2[i].selected) {        
+                    let selected=document.createElement("li").innerHTML=form2[i].value
+                    document.getElementById('footer').append(selected)
+                }
+            }
+
+            let form3=document.getElementById('group').querySelectorAll('option')
+            for (let i = 0; i < form3.length; i++) {
+                if (form3[i].selected) {        
+                    let selected=document.createElement("li").innerHTML=form3[i].value
+                    document.getElementById('footer').append(selected)
+                }
+            }
+        }
+        )
+    </script>
+</body>
+</html>

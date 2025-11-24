@@ -1,0 +1,32 @@
+.firstbut:hover {
+    background-color: black;
+    color:white;
+}
+button {
+    background-color: white;
+    border: none;
+    width: 150px;
+    height: 50px;
+}
+.secbut {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+}
+.secbut:hover {
+    border:4px solid yellow;
+}
+.secbut:hover button{
+    border: 4px solid red;
+}
+.thibut:hover {
+    border-top: 4px solid green;
+    border-bottom: 4px solid green;
+}
+.fourbut:hover {
+    border-right: 4px solid blue;
+    border-left: 4px solid blue;
+}
+.trip:hover {
+    background-image: radial-gradient(circle at center, yellow, 7px, pink, purple, cyan);
+}

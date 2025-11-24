@@ -1,0 +1,57 @@
+
+shop {
+    background-color: lightcyan;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 30% 30% 10%;
+    grid-template-rows: 15vh 15vh 15vh 15vh 15vh 15vh;
+    margin: 10px;
+}
+title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+color:blueviolet;
+text-align: center;
+font-weight: bold;
+font-size: 40px;
+    background-color: yellow;
+}
+object {
+    
+    display: table-row;
+    width: 100vw;
+}
+item, description {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+item { 
+    font-size: 30px;
+    font-weight: bolder;
+    color: red;
+}
+description {
+    font-size: 25px;
+    font-style: oblique;
+    color: orange;
+}
+buy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+button {
+    box-sizing: border-box;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: burlywood;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 20px;
+    cursor: pointer;
+}

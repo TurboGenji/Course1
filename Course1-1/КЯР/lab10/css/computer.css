@@ -1,0 +1,21 @@
+.menu_btn {
+    cursor: pointer;
+    position: absolute;
+    left: 30%;
+}
+ul {
+    position: absolute;
+    right: 0;
+    width: 500px;
+}
+li {
+    margin-left: 20px;
+    display: inline;
+    float: left;
+}
+input {
+    visibility: hidden;
+}
+label {
+    visibility: hidden;
+}

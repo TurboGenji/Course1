@@ -1,0 +1,144 @@
+body {
+  color: white;
+  background-color: rgb(35, 35, 35);
+}
+
+.logo {
+  float: left;
+  margin-left: 5%;
+  margin-top: 50px;
+  width: 10%;
+  height: auto;
+}
+
+header {
+  border: 2px solid white;
+  width: 100%;
+  height: 200px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  float: right;
+  margin-right: 20px;
+  align-items: center;
+  height: 100%;
+  width: 60%;
+}
+nav div {
+  padding: 10px;
+  border: 2px solid white;
+  border-radius: 4px;
+}
+nav div a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+  border: 2px solid white;
+}
+main h1 {
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: 2px solid white;
+}
+main .left {
+  display: inline-block;
+  width: 65%;
+}
+main .left * {
+  margin-bottom: 20px;
+}
+main .left .logos {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+main .left .logos .log {
+  border: 2px solid white;
+  width: 20%;
+}
+main .left .logos .log .logi {
+  width: 100%;
+  height: 100%;
+}
+main .left .texting {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+main .left .texting div {
+  font-size: 6.6666666667px;
+  display: inline-block;
+  box-sizing: border-box;
+  padding-left: 10px;
+  padding-right: 10px;
+  width: 30%;
+  border: 2px solid white;
+}
+main .right {
+  position: absolute;
+  right: 10px;
+  display: inline-block;
+  width: 32%;
+}
+main .right * {
+  margin-bottom: 20px;
+}
+main .right .form {
+  border: 2px solid white;
+}
+main .right .form h2 {
+  font-size: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  font-style: oblique;
+  font-family: "Times New Roman", Times, serif;
+  text-shadow: 5px 5px 2px gray;
+}
+main .right .form form {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+main .right .form form div {
+  display: inline-block;
+  margin-top: 18%;
+  width: 50%;
+  height: 100px;
+  top: 0;
+}
+main .right .form form div input {
+  border-radius: 5px;
+  width: 90%;
+}
+main .right .more {
+  border: 2px solid white;
+  width: 100%;
+  display: inline-flex;
+}
+main .right .more .img {
+  width: 20%;
+}
+main .right .more .img img {
+  width: 100%;
+}
+main .right .more .text {
+  font-size: 6.6666666667px;
+  width: 80%;
+}
+
+footer {
+  width: 100%;
+  border: 2px solid white;
+}
+footer p {
+  margin-left: 20px;
+}/*# sourceMappingURL=style.css.map */

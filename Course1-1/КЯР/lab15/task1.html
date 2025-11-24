@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Task 1</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <style>
+        img {
+            width: 300px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <img src="image/91679781_p0_master1200.jpg" id="first">
+    <div style="width:300px; height:200px; display: none" id="lol">I don't know what to say here, but I actually know that art was beautiful, wasn't it?</div>
+    <img src="image/pkPRj0v4EpM.jpg" id="sec">
+    <img src="image/U7G0Vpe6lXk.jpg" id="third">
+    <script>
+        document.getElementById("first").addEventListener("mouseover", change1)
+        document.getElementById("lol").addEventListener("mouseout", change10)
+        document.getElementById("sec").addEventListener("click", border)
+        document.getElementById("third").addEventListener("mouseover", ichange)
+        document.getElementById("third").addEventListener("mouseout", ichange1)
+
+        function change1() {
+            let image=document.getElementById("first")
+                image.style.display="none"
+            let text=document.getElementById("lol")
+                text.style.display="inline-block"
+        }
+        function change10() {
+            let image=document.getElementById("first")
+                image.style.display="inline"
+            let text=document.getElementById("lol")
+                text.style.display="none"
+        }
+        function border() {
+            let image=document.getElementById("sec")
+                image.style.border="10px solid red"
+        }
+        function ichange() {
+            let image=document.getElementById("third")
+                image.src='image/unknown.png'
+        } 
+        function ichange1() {
+            let image=document.getElementById("third")
+                image.src='image/U7G0Vpe6lXk.jpg'
+        }  
+    </script>
+</body>
+</html>

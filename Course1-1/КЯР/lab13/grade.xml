@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="grade.xsl"?>
+<grade>
+
+<stud>
+<name>Терехович Алексей</name>
+<mark>9</mark>
+</stud>
+
+<stud>
+<name>Ярохович Артур</name>
+<mark>0</mark>
+</stud>
+
+<stud>
+<name>Мойсенович Артур</name>
+<mark>7</mark>
+</stud>
+
+<stud>
+<name>Жук Вадим</name>
+<mark>6</mark>
+</stud>
+
+<stud>
+<name>Мирон Никита</name>
+<mark>8</mark>
+</stud>
+
+<stud>
+<name>Филипюк Илья</name>
+<mark>9</mark>
+</stud>
+
+<stud>
+<name>Титов Артем</name>
+<mark>2</mark>
+</stud>
+
+</grade>

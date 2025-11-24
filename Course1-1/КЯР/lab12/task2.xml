@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE shop [
+<!ELEMENT shop (title, item, description, buy, button)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT item (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT buy (#PCDATA)>
+<!ELEMENT button (#PCDATA)>
+<!ENTITY buy "BUY">
+]>
+<?xml-stylesheet type="text/css" href="design/style2.css"?>
+<shop>
+
+<title>
+Name
+</title>
+<title>
+Description
+</title>
+<title>
+Buy button
+</title>
+
+
+
+<item>Ice-cream</item>
+<description>Cold dessert that everyone likes</description>
+<buy><button>&buy;</button></buy>
+
+
+
+<item>Knife</item>
+<description>Best tool for murdering</description>
+<buy><button>&buy;</button></buy>
+
+
+<item>Soap</item>
+<description>Better use with rope</description>
+<buy><button>&buy;</button></buy>
+
+
+<item>Rope</item>
+<description>Better use with soap</description>
+<buy><button>&buy;</button></buy>
+
+<item>Milk</item>
+<description>Your father won't need to go for another one</description>
+<buy><button>&buy;</button></buy>
+</shop>

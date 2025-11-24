@@ -1,0 +1,3 @@
+D:\coding\univ\лабы (опасно для жизни)\2 сем\КПО\lab 006\SE_Lab06\Debug\SE_Lab06.exe
+C:\BELSTU\Course1-2\КПО\Паша\SE_Lab06\Debug\SE_Lab06.exe
+C:\BELSTU\Course1-2\КПО\SE_LAB6\SE_Lab06\Debug\SE_Lab06.exe

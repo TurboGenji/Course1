@@ -1,0 +1,156 @@
+@import 'var';
+@mixin border {
+    border: 2px solid $w;
+}
+@function double($font) {
+    @if ($font >= 60px) {
+        @return calc($font/4);
+    }
+    @else {
+        @return calc($font/3)
+    }
+}
+
+body {
+    color: $w;
+    background-color: rgb(35, 35, 35);
+}
+.logo {
+    float: left;
+    margin-left: 5%;
+    margin-top: 50px;
+    width: 10%;
+    height: auto;
+}
+header {
+    @include border;
+    width: 100%;
+    height: 200px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    float: right;
+    margin-right: 20px;
+    align-items: center;
+    height: 100%;
+    width: 60%;
+    div {
+        padding: 10px;
+        @include border;
+        border-radius: 4px;
+        a {
+            color: $w;
+            text-decoration: none;
+        }
+    }
+}
+
+main {
+    
+    width: 100%;
+    @include border;
+    h1 {
+        text-align: center;
+        padding: 20px;
+        font-size: $font;
+        font-style: italic;
+        font-weight: bold;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        @include border;
+    }
+    .left {
+        display: inline-block;
+        width: 65%;
+        * {
+            margin-bottom: 20px;
+        }
+        .logos{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            .log {
+                @include border;
+                width: 20%;
+                .logi {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
+        
+        .texting {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            div {
+                font-size: double($font);
+                display: inline-block;
+                box-sizing: border-box;
+                padding-left: 10px;
+                padding-right: 10px;
+                width: 30%;
+                @include border;
+            }
+        }
+    }
+    .right {
+        position: absolute;
+        right: 10px;
+        display: inline-block;
+        width: 32%;
+        * {
+            margin-bottom: 20px;
+        }
+        .form {
+            @include border;
+            h2 {
+                font-size: $font;
+                text-align: center;
+                text-transform: uppercase;
+                font-style: oblique;
+                font-family: 'Times New Roman', Times, serif;
+                text-shadow: 5px 5px 2px gray;
+            }
+            form {
+                display: flex;
+                justify-content: space-between;
+               width: 100%;
+            div {
+                display: inline-block;
+                margin-top: 18%;
+                width: 50%;
+            input {
+                border-radius: 5px;
+                width: 90%;
+            }
+            height: 100px;
+            top: 0;
+        }
+    }
+        }
+        .more {
+            @include border;
+            width: 100%;
+            display: inline-flex
+            ;
+            .img {
+                width: 20%;
+                img {
+                    width: 100%;
+                }
+            }
+            .text {
+                font-size: double($font);
+                width: 80%;
+            }
+        }
+    }
+}
+footer {
+    width: 100%;
+    @include border;
+    p {
+        margin-left: 20px;
+    }
+}

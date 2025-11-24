@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .grid {
+                display: grid;
+                grid-template-areas:
+                "nav header header"
+                "nav info1 info2"
+                "footer footer footer"
+            ;
+            grid-gap: 2px;
+                grid-template-columns: 10% 50% 40%;
+                grid-template-rows: 100px 500px 100px;
+            }
+            .grid div {
+                border: 2px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="grid">
+            <div style="grid-area: nav;">
+                Источники:<br>
+                <a href="https://ru.wikipedia.org/wiki/HTML5">HTML5</a><br>
+                <a href="https://ru.wikipedia.org/wiki/CSS">CSS3</a><br>
+                <a href="https://developer.mozilla.org/ru/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout">Grid</a>
+            </div>
+            <div style="grid-area: header;">
+Информация о HTML5, CSS3 и Grid-верстке
+            </div>
+            <div style="grid-area: info1;">
+                Что такое грид?<br>
+                Грид представляет собой пересекающийся набор горизонтальных и вертикальных линий, образующих колонки и строки. Элементы могут быть помещены в грид в пределах линий этих колонок и строк. Грид имеет следующие особенности:
+            </div>
+            <div style="grid-area: info2;">
+                Фиксированные и гибкие размеры полос<br>
+                Расположение элемента<br>
+                Создание дополнительных полос для хранения контента<br>
+                Управление выравниванием<br>
+                Управление перекрывающимся контентом<br>
+            </div>
+            <div style="grid-area: footer;">
+                Сделал Терехович Алексей, 1-6 ПИ, ФИТ
+            </div>
+        </div>
+    </body>
+</html>

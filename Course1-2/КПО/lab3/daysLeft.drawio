@@ -1,0 +1,53 @@
+<mxfile host="Electron" modified="2024-03-14T09:11:34.016Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/23.1.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="YZgR9c8ZQk9iKSlYUeV5" version="23.1.5" type="device">
+  <diagram name="Страница — 1" id="m0yPghPqknA4LFj3H4sf">
+    <mxGraphModel dx="1151" dy="682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fCC5Y23arOvxonTfqjiY-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-115">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="413.66666666666674" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-115" value="Начало&lt;br&gt;daysLeft(int date, int birth, bool vesok)" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="364" y="40" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-117" target="fCC5Y23arOvxonTfqjiY-119">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-117" value="poradOfDate = poradNomer(date / 1000, vesok);&lt;br&gt;poradOfBirth = poradNomer(birth, vesok)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="314" y="140" width="199" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-123" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-119" target="fCC5Y23arOvxonTfqjiY-122">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-125" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-119" target="fCC5Y23arOvxonTfqjiY-124">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-119" value="poradOfBirth &amp;lt;&lt;br&gt;poradOfDate&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="361" y="260" width="106" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-122" target="fCC5Y23arOvxonTfqjiY-126">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="520" />
+              <mxPoint x="414" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-122" value="days += 365 + (vesokos(date + 1) - poradOfDate;&lt;br&gt;days += poradOfBirth" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="285" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-127" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-124" target="fCC5Y23arOvxonTfqjiY-126">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-124" value="days = poradOfBirth - poradOfDate" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="420" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-126" value="return days" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="560" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

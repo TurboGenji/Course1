@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="task.xsl"?>
+<shop>
+<item>
+<name>Ice-cream</name>
+<cost>15</cost>
+<desc>Cooling dessert that everyone likes</desc>
+</item>
+
+<item>
+<name>Knife</name>
+<cost>150</cost>
+<desc>Good thing for murdering</desc>
+</item>
+
+<item>
+<name>Soap</name>
+<cost>4</cost>
+<desc>Better use with rope</desc>
+</item>
+
+<item>
+<name>Rope</name>
+<cost>7</cost>
+<desc>Better use with soap</desc>
+</item>
+
+<item>
+<name>Milk</name>
+<cost>1</cost>
+<desc>No father will be lost again</desc>
+</item>
+</shop>

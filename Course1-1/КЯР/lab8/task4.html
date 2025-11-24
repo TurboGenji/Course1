@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        li {
+            width: 200px
+        }
+       span { 
+        border: 2px solid black;
+        display: block;
+        text-indent: 40px;
+        width: 200px;
+        height: 30px;
+        background: url(fitimg/facultet1.png) no-repeat 0 0;
+       }
+        nav>ul>li {
+            margin: 20px;
+            display: inline;
+            float: left;           
+        }
+        a:visited {
+            color: green;
+        }
+        a {
+            color: green;
+            text-decoration: none;
+        }
+        li ul li {
+            width: 200px;
+            list-style-type: none;
+            border: 2px solid black;
+        }
+        li ul {    
+        position: relative;
+        left: -40px;
+        display: none;
+        }
+        li:hover .fit {
+            background-position: 0 -30px;
+        }
+        li:hover .pim {
+            background-position: 0 -60px;
+        }
+        li:hover .htit {
+            background-position: 0 -90px;
+        }
+        li:hover ul {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+<ul>
+    <li><span>БГТУ</span><ul>
+
+    </ul></li>
+
+
+    <li><span class="fit">ИТ</span><ul>
+        <li><a href="https://isit.belstu.by/">Кафедра ИСиТ</a></li>
+        <li><a href="https://belstu.by/fakultety/fit/ivd">Кафедра ИиВД</a></li>
+        <li><a href="https://belstu.by/fakultety/fit/pi">Кафедра ПИ</a></li>
+    </ul></li>
+
+
+    <li><span class="pim">ПиМ</span><ul>
+        <li><a href="https://pim.belstu.by/?page_id=9">Кафедра ПП</a></li>
+        <li><a href="https://pim.belstu.by/?page_id=11">Кафедра ППОиСОИ</a></li>
+        <li><a href="https://pim.belstu.by/?page_id=17">Кафедра БФ</a></li>
+        <li><a href="https://pim.belstu.by/?page_id=13">Кафедра РИТ</a></li>
+        <li><a href="https://pim.belstu.by/?page_id=15">Кафедра МКиТП</a></li>
+    </ul></li>
+
+
+    <li><span class="htit">ХТиТ</span><ul>
+        <li><a href="https://belstu.by/fakultety/htit/tnvioht">Кафедра ТНВиОХТ</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/htet">Кафедра ХТЭПиМЭТ</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/miahisp">Кафедра МиАХИСП</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/piahp">Кафедра ПиАХП</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/tsik">Кафедра ТСиК</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/htvm">Кафедра ХТВМ</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/pe">Кафедра ПЭ</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/appie">Кафедра АППиЭ</a></li>
+        <li><a href="https://belstu.by/fakultety/htit/mik">Кафедра МиК</a></li>
+    </ul></li>
+</ul>
+</nav>
+</body>
+</html>

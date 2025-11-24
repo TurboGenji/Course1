@@ -1,0 +1,37 @@
+﻿Сборка начата 25.02.2024 16:09:25.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\Course1-2\КПО\lab1\lab1r\lab1r.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "x64\Debug\lab1r.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt dateFunctions.cpp main.cpp ownFunctions.cpp
+         dateFunctions.cpp
+         main.cpp
+         ownFunctions.cpp
+     1>C:\BELSTU\Course1-2\КПО\lab1\lab1r\ownFunctions.cpp(8,14): warning C4838: Преобразование из "int" в "SHORT" требует сужающего преобразования.
+     1>C:\BELSTU\Course1-2\КПО\lab1\lab1r\ownFunctions.cpp(8,17): warning C4838: Преобразование из "int" в "SHORT" требует сужающего преобразования.
+     1>C:\BELSTU\Course1-2\КПО\lab1\lab1r\ownFunctions.cpp(38,29): warning C4244: +=: преобразование "double" в "int", возможна потеря данных
+         Создание кода...
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"C:\BELSTU\Course1-2\КПО\lab1\x64\Debug\lab1r.exe" /INCREMENTAL /ILK:"x64\Debug\lab1r.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\BELSTU\Course1-2\КПО\lab1\x64\Debug\lab1r.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\BELSTU\Course1-2\КПО\lab1\x64\Debug\lab1r.lib" /MACHINE:X64 x64\Debug\dateFunctions.obj
+         x64\Debug\main.obj
+         x64\Debug\ownFunctions.obj
+         lab1r.vcxproj -> C:\BELSTU\Course1-2\КПО\lab1\x64\Debug\lab1r.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\lab1r.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\lab1r.tlog\lab1r.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\Course1-2\КПО\lab1\lab1r\lab1r.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "C:\BELSTU\Course1-2\КПО\lab1\lab1r\lab1r.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         C:\BELSTU\Course1-2\КПО\lab1\lab1r\ownFunctions.cpp(8,14): warning C4838: Преобразование из "int" в "SHORT" требует сужающего преобразования.
+         C:\BELSTU\Course1-2\КПО\lab1\lab1r\ownFunctions.cpp(8,17): warning C4838: Преобразование из "int" в "SHORT" требует сужающего преобразования.
+         C:\BELSTU\Course1-2\КПО\lab1\lab1r\ownFunctions.cpp(38,29): warning C4244: +=: преобразование "double" в "int", возможна потеря данных
+
+    Предупреждений: 3
+    Ошибок: 0
+
+Прошло времени 00:00:02.19

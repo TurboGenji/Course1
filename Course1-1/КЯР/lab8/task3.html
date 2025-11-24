@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    li {
+        list-style-type: none;
+    }
+    .main {
+        display: block;
+        width: 200px;
+        border: 1px solid black;
+        background-color: yellow;
+        padding: 15px;
+        
+    }
+    li>ul>li {
+        position: relative;
+        padding: 10px;
+        background-color: red;
+        border: 2px dashed black;
+        width: 100px;
+    }
+    li>ul {
+        position: relative;
+        left: -40px;
+        display: none;
+    }
+    nav>ul {
+        position: absolute;
+        
+    }
+    nav li:hover>ul {
+        display: block;
+    }
+
+    a {
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+<nav>
+    <ul>
+        <li><span class="main">Меню</span>   <ul>
+                <li><a href="task3/task3.html">Форма</a></li>
+                <li><a href="task3/task4.html">Шахматная доска</a></li>
+                <li><a href="task3/task2.html">Фотогалерея</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+</body>
+</html>

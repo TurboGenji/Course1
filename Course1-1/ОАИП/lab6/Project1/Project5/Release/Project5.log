@@ -1,0 +1,34 @@
+﻿Сборка начата 15.10.2023 17:01:42.
+Уровень детализации журнала: Normal.     1>Проект "C:\BELSTU\ОАИП\lab6\Project1\Project5\Project5.vcxproj" в узле 2 (целевые объекты Build).
+     1>InitializeBuildStatus:
+         Создание "Release\Project5.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Release\Project5.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.37.32822\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Release\\" /Fd"Release\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt dop2.cpp
+         dop2.cpp
+     1>C:\BELSTU\ОАИП\lab6\Project1\Project5\dop2.cpp(4,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+     1>C:\BELSTU\ОАИП\lab6\Project1\Project5\dop2.cpp(6,15): warning C4101: i: неиспользованная локальная переменная
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.37.32822\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"C:\BELSTU\ОАИП\lab6\Project1\Release\Project5.exe" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\BELSTU\ОАИП\lab6\Project1\Release\Project5.pdb" /SUBSYSTEM:CONSOLE /OPT:REF /OPT:ICF /LTCG:incremental /LTCGOUT:"Release\Project5.iobj" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\BELSTU\ОАИП\lab6\Project1\Release\Project5.lib" /MACHINE:X86 /SAFESEH Release\dop2.obj
+         Создание кода
+         1 of 10 functions (10.0%) were compiled, the rest were copied from previous compilation.
+           0 functions were new in current compilation
+           0 functions had inline decision re-evaluated but remain unchanged
+         Создание кода завершено
+         Project5.vcxproj -> C:\BELSTU\ОАИП\lab6\Project1\Release\Project5.exe
+       FinalizeBuildStatus:
+         Файл "Release\Project5.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Release\Project5.tlog\Project5.lastbuildstate".
+     1>Сборка проекта "C:\BELSTU\ОАИП\lab6\Project1\Project5\Project5.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "C:\BELSTU\ОАИП\lab6\Project1\Project5\Project5.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         C:\BELSTU\ОАИП\lab6\Project1\Project5\dop2.cpp(4,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+         C:\BELSTU\ОАИП\lab6\Project1\Project5\dop2.cpp(6,15): warning C4101: i: неиспользованная локальная переменная
+
+    Предупреждений: 2
+    Ошибок: 0
+
+Прошло времени 00:00:00.86

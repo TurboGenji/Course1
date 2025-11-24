@@ -1,0 +1,77 @@
+div:nth-of-type(4) img {
+    width: auto;
+    height: auto;
+    position: absolute;
+}
+div:nth-of-type(4) img:nth-of-type(1){
+    animation: forwards;
+    animation-duration: 5s;
+    animation-name: card1;
+    animation-iteration-count: infinite;
+}
+div:nth-of-type(4) img:nth-of-type(2){
+    animation: forwards;
+    animation-duration: 5s;
+    animation-name: card2;
+    animation-iteration-count: infinite;
+}
+div:nth-of-type(4) img:nth-of-type(3){
+    animation: forwards;
+    animation-duration: 5s;
+    animation-name: card3;
+    animation-iteration-count: infinite;
+}
+div:nth-of-type(4) img:nth-of-type(4){
+    animation: forwards;
+    animation-duration: 5s;
+    animation-name: card4;
+    animation-iteration-count: infinite;
+}
+@keyframes card1 {
+    0% {
+        transform: perspective(200px) rotateY(20deg);
+    }
+    25% {
+        transform: rotateY(0deg);
+    }
+    80% {}
+    100% {
+        transform: perspective(200px) rotateY(20deg);;
+    }
+}
+@keyframes card2 {
+    0% {
+        transform: perspective(200px) rotateY(20deg);
+    }
+    50% {
+        transform:  perspective(200px) rotateY(0deg) translate(120px);
+    }
+    100% {
+        filter: blur(10px);
+        transform: perspective(200px) translate(0) rotateY(20deg);;
+    }
+}
+@keyframes card3 {
+    0% {
+        transform: perspective(200px) rotateY(20deg);
+    }
+    50% {
+        transform: perspective(200px) translate(240px) rotateY(0deg);
+    }
+    100% {
+        filter: grayscale(1);
+        transform: perspective(200px) translate(0) rotateY(20deg);;
+    }
+}
+@keyframes card4 {
+    0% {
+        transform: perspective(200px) rotateY(20deg);
+    }
+    50% {
+        transform: perspective(200px) translate(360px) rotateY(0deg);
+    }
+    100% {
+        filter: invert(1);
+        transform: perspective(200px) translate(0) rotateY(20deg);;
+    }
+}

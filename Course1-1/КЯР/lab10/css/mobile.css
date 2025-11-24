@@ -1,0 +1,28 @@
+.cook {
+    display: flex;
+    margin: 30px;
+    flex-flow: column;
+}
+#menu__toggle {
+    float: right;
+    cursor: pointer;
+    height: 50px;
+}
+.menu_btn {
+    font-size: 40px;
+    position: absolute;
+    right: 0;
+}
+.menu_box {
+    position: absolute;
+    right: 30px;
+    top: 10px;
+    visibility: hidden;
+    z-index: 2;
+}
+#menu__toggle:checked ~ .menu_box {
+    visibility: visible;
+}
+li {
+    color: green;
+}

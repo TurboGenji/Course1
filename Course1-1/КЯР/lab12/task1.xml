@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="design/style.css"?>
+<shop xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="task3.xsd">
+
+<title>
+Name
+</title>
+<title>
+Description
+</title>
+<title>
+Buy button
+</title>
+
+
+
+<item>Ice-cream</item>
+<description>Cold dessert that everyone likes</description>
+<buy><button>Buy</button></buy>
+
+
+
+<item>Knife</item>
+<description>Best tool for murdering</description>
+<buy><button>Buy</button></buy>
+
+
+<item>Soap</item>
+<description>Better use with rope</description>
+<buy><button>Buy</button></buy>
+
+
+<item>Rope</item>
+<description>Better use with soap</description>
+<buy><button>Buy</button></buy>
+
+<item>Milk</item>
+<description>Your father won't need to go for another one</description>
+<buy><button>Buy</button></buy>
+</shop>

@@ -1,0 +1,15 @@
+h1 {
+    animation-name: opacity;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-duration: 2s;
+}
+
+@keyframes opacity {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 0.8;
+    }
+}

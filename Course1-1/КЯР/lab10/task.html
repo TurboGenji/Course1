@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" media="only screen and (min-width: 1280px)" href="css2/cssmax.css">
+
+
+        <link rel="stylesheet" media="only screen and (min-width: 481px)" href="css/computer.css">
+        <link rel="stylesheet" media="only screen and (max-width: 480px)" href="css/mobile.css">
+        <meta name="viewport" content="width=device-width">
+        <style>
+            @import url(css2/cssmed.css) (min-width: 768px) and (max-width: 1279px);
+            @media (min-width: 480px) and (max-width:767px){
+                .screen div {
+                    color: red;
+                }
+            }
+            .screen {
+                display: flex;
+                justify-content: space-between;
+            }
+            .screen div{
+                width: 150px;
+                height: 200px;
+            }
+            div img {
+                display: block;
+                width: 100%;
+               
+            }
+            @media (max-width:1279px) {
+                .screen {
+                    flex-flow: column;
+                }
+                .screen div {
+                    margin-top: 150px;
+                    width: 100%;
+                }
+                div img {
+                    height: 300px;
+                }
+            }
+
+
+            menu {
+                display: flex;
+                justify-content: center;
+            }
+            .cook {
+                display: flex;
+            }
+            .cook div {
+                border: 2px solid black;
+            }
+            .header {
+                text-align: center;
+                margin-bottom: 20px;
+                height: 100px;
+                border: 2px solid black;
+            }
+            #menu__toggle {
+                opacity: 0;
+            }
+            
+            .menu_button {
+                display: inline;
+                position: absolute;
+                right: 20px;
+            }
+            li {
+                list-style-type: none;
+                border: 2px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="menu">
+            <div class="header">
+                Flexbox-верстка
+                <div class="menu_button">
+                <input id="menu__toggle" type="checkbox">
+                <label class="menu_btn" for="menu__toggle">
+                    &#8801;
+                </label>
+                <ul class="menu_box">
+                    <li>Новый прикол</li>
+                    <li>Ещё один прикол</li>
+                    <li>Очередной прикол</li>
+                </ul>
+                </div>
+            </div>
+            <div class="cook">
+                <div>
+                    <video src="video/Skillet - Falling Inside The Black [HQ].mp4" controls width="100%" height="250px" loop></video><br>
+                    <video src="video/Skillet - _Sick Of It_ Official Video.mp4" controls width="100%" height="250px" loop></video><br>
+                    <video src="video/Skillet - Hero (Official Video).mp4" controls width="100%" height="250px" loop></video>
+                </div>
+                <div><p>Это новая технология, которая уже имеет достаточно широкую поддержку браузеров. Flexbox предоставляет инструменты для быстрого создания сложных, гибких макетов, и функции, которые были сложны в традиционных методах CSS. В этой статье объясняются все основы данной технологии.</p>
+                <p>Долгое время единственными надёжными инструментами CSS вёрстки были такие способы как Float (обтекание) и позиционирование.</p>
+                <p>
+                    С их помощью сложно или невозможно достичь следующих простых требований к макету.
+                </p></div>
+                <div>
+                    <audio src="audio/mixkit-arcade-game-jump-coin-216.wav" controls></audio><br>
+                    <audio src="audio/mixkit-money-bag-drop-1989.wav" controls></audio><br>
+                    <audio src="audio/mixkit-positive-game-alert-3151.wav" controls></audio>
+                </div>
+            </div>
+        </div>
+        <div class="screen">
+            <div><img src="img/109175240_p0.jpg" alt="">Надпись</div>
+            <div><img src="img/20230711_121149.jpg" alt="">Надпись</div>
+            <div><img src="img/3bbb3cc3732bd8d8.jpg" alt="">Надпись</div>
+            <div><img src="img/6m-CkKfOAg.jpg" alt="">Надпись</div>
+            <div><img src="img/a56d15cd2c3cad2e9143168c41c0d23c.png" alt="">Надпись</div>
+            <div><img src="img/artworks-uEbdSZ4SzWwq7paG-WYQriw-t500x500.jpg" alt="">Надпись</div>
+            <div><img src="img/Fr6eRU9aQAEvXt5.jpg" alt="">Надпись</div>
+            <div><img src="img/FZf_wCeaIAAluFO.jpg" alt="">Надпись</div>
+        </div>
+    </body>
+</html>

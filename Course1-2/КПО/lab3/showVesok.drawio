@@ -1,0 +1,46 @@
+<mxfile host="Electron" modified="2024-03-14T08:41:30.495Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/23.1.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="HPW9h8kgA9br7X5BxRL7" version="23.1.5" type="device">
+  <diagram name="Страница — 1" id="m0yPghPqknA4LFj3H4sf">
+    <mxGraphModel dx="942" dy="558" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fCC5Y23arOvxonTfqjiY-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-87" target="fCC5Y23arOvxonTfqjiY-96">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-87" value="Вывод:&lt;br&gt;&quot;Год не високосный&quot;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="341" y="260" width="146" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-88" value="Начало&lt;br&gt;showVesok(bool vesok)" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="364" y="50" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-93" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-89" target="fCC5Y23arOvxonTfqjiY-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-89" value="vesok" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="364" y="130" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-88" target="fCC5Y23arOvxonTfqjiY-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-91" value="Вывод:&lt;br&gt;&quot;Год високосный&quot;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="520" y="260" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.582;entryY=0.012;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-89" target="fCC5Y23arOvxonTfqjiY-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-94" value="Да" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="455" y="150" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-95" value="Нет" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="410" y="220" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-96" value="Конец&lt;br&gt;showVesok(bool vesok)" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="364" y="410" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fCC5Y23arOvxonTfqjiY-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="fCC5Y23arOvxonTfqjiY-91" target="fCC5Y23arOvxonTfqjiY-96">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

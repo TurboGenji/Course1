@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .grid {
+                display: grid;
+                grid-template-areas: 
+                "header header header"
+                "nav info1 info2"
+                "footer footer footer"
+                ;
+                grid-gap: 2px;
+                grid-template-columns: 10% 50% 40%;
+                grid-template-rows: 100px 500px 100px;
+            }
+            .grid div {
+                border: 2px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="grid">
+            <div style="grid-area: nav;">
+                Источники:<br>
+                <a href="https://ru.wikipedia.org/wiki/HTML5">HTML5</a><br>
+                <a href="https://ru.wikipedia.org/wiki/CSS">CSS3</a><br>
+                <a href="https://developer.mozilla.org/ru/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout">Grid</a>
+            </div>
+            <div style="grid-area: header;">
+Информация о HTML5, CSS3 и Grid-верстке
+            </div>
+            <div style="grid-area: info1;">
+                Способы подключения CSS к документу
+Правила CSS могут располагаться как в самом веб-документе, внешний вид которого они описывают, так и во внешних файлах, имеющих расширение .css. Формат CSS — это текстовый файл, в котором содержится перечень правил CSS и комментариев к ним.<br>
+Стили CSS могут быть подключены или внедрены в описываемый ими веб-документ четырьмя способами:
+            </div>
+            <div style="grid-area: info2;">
+                когда описание стилей находится в отдельном файле, оно может быть подключено к документу посредством элемента link, включённого в элемент head<br><br>
+                когда файл стилей размещается отдельно от родительского документа, он может быть подключён к документу инструкцией @import в элементе style<br><br>
+                когда стили описаны внутри документа, они могут быть включены в элемент style, который, включается в элемент head<br><br>
+                когда стили описаны в теле документа, они могут располагаться в атрибутах отдельного элемента<br><br>
+            </div>
+            <div style="grid-area: footer">
+                Сделал Терехович Алексей, 1-6 ПИ, ФИТ
+            </div>
+        </div>
+    </body>
+</html>
